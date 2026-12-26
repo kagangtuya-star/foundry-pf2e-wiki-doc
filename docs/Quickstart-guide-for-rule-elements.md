@@ -3548,24 +3548,6 @@ The TokenLight rule element can be used to add light to a token with an effect. 
 }
 ```
 
-The one exception to the form's completeness is the new v12 animated transitions. Those can be added with
-
-```json
-{
-  "key": "TokenImage",
-  "value": "modules/pf2e-tokens-bestiaries/tokens/draconic/dragons/dragon-red-adult.webp",
-  "predicate": [
-    "self:effect:dragon-form-diabolic"
-  ],
-  "scale": 2,
-  "animation": {
-    "transition": "swirl"
-  }
-}
-```
-
-The transition types are `crosshatch, dots, fade, glitch, hole, holeSwirl, hologram, morph, swirl, waterDrop, waves, whiteNoise, wind`
-
 ## Token Mark
 TokenMark is a simple, yet powerful Rule Element that can be used to mark a token, which can be used as a predicate for other rule elements. For example, Devise a Strategem uses this rule element:
 ```json
