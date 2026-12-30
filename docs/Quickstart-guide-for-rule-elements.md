@@ -2489,6 +2489,28 @@ This adds a note for the ghostly shift spell when the spell is amped. The value 
 }
 ```
 
+Since we are limited to using markdown rather than HTML we have to use a special argument to insert horizontal rules into your text. Any text with `"divider": true` has a line above it.
+
+```json
+{
+  "itemId": "{item|id}",
+  "key": "ItemAlteration",
+  "mode": "add",
+  "property": "description",
+  "value": [
+    {
+      "text": "This text doesn't have a divider above it"
+    },
+    {
+      "text": "This text does",
+      "divider": true
+    }
+  ]
+}
+```
+
+<img width="627" height="322" alt="image" src="https://github.com/user-attachments/assets/bf3392c9-ac1e-4020-955a-5b18b2a1c303" />
+
 A description override replaces the text entirely, and can use HTML. Since this will go through a resolve pass you can use a description alteration to grab values from actor data that are not normally available to inlines, such as this example from Battlezoo Dragons that grabs data set in the actor flags by AE like rule elements on other features.
 
 ```json
